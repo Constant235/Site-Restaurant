@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Stack+Sans+Headline:wght@200..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* ----------Les raccourcis pour les couleurs---------- */
+:root{
+    --texte1: #090909;
+    --texte2: #f9f9f9;
+    --texte3: #009233;
+    --bg1: #f9f9f9;
+    --bg2: #ffffff;
+    --bg3: #009233;
+    --bg_noire_transparent: rgba(0, 0, 0, 0.85);
+}
+/* ------------ */
+
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg2);
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+
+/* --------------------style du header------------------ */
+nav{
+    background: var(--bg2);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+nav .nom-restaurant{
+    color: var(--texte3);
+}
+
+nav .nom-restaurant:hover{
+    color: var(--texte3);
+}
+
+nav .nav-link{
+    text-decoration: none;
+    color: var(--texte1);
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+
+}
+
+nav .nav-link:hover{
+    color: var(--texte3);
+}
+
+
+/* ---Bouton hamburger personnalisé---- */
+button.navbar-toggler {
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+.toggler-icon {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: black;
+  margin: 5px 0;
+  transition: 0.4s;
+}
+
+/* Animation quand menu ouvert */
+.navbar-toggler:not(.collapsed) .toggler-icon:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.navbar-toggler:not(.collapsed) .toggler-icon:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar-toggler:not(.collapsed) .toggler-icon:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+/* ------------- */
+
+.contenu-header{
+    background: url("images/image-header.webp") no-repeat center center/cover;
+    min-height: 98vh;
+}
+
+.contenu{
+    min-height: 98vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.sous-titre-header{
+    color: var(--texte2);
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.titre-header{
+    color: var(--texte2);
+}
+
+.contenu-header p{
+    color: var(--texte2);
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.appel-action{
+    display: flex;
+    margin-top: 20px;
+}
+
+.appel-action a{
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.action-reserver{
+    background-color: var(--bg3);
+    color: var(--texte2);
+}
+
+.action-reserver:hover{
+    background-color: var(--bg2);
+    color: var(--texte3);
+}
+
+.action-commander{
+    background-color: transparent;
+    color: var(--texte2);
+    border: 1px solid var(--texte2);
+}
+
+.action-commander:hover{
+    background-color: var(--bg2);
+    color: var(--texte3);
+}
+
+.action-contact{
+    background-color: var(--bg2);
+    color: var(--texte3);
+}
+
+.action-contact:hover{
+    background-color: var(--bg3);
+    color: var(--texte2);
+}
+
+/* Version mobile */
+@media (max-width: 768px){
+
+    header, .contenu-header, .contenu{
+        height: 100vh;
+    }
+
+}
+
+
+/* --------------------------Contenu principale------------------------ */
+
+main{
+    background: var(--bg1);
+}
+
+.section-menu{
+    padding: 80px 0;
+    text-align: center;
+}
+
+.trait{
+    width: 100px;
+    height: 5px;
+    background: var(--bg3); 
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+main .titre{
+    color: var(--texte1);
+    font-weight: 700;
+}
+
+main .sous-titre{
+    color: var(--texte1);
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+
+.menu-principal{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.boissons, .desserts{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.offres{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+}
+
+@media (max-width: 768px){
+
+    .boissons, .desserts, .offres{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* Carte */
+.card{
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.offres .card{
+    padding: 10px;
+    background: var(--bg1);
+   box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.menu-principal .card:hover{
+    transform: translateY(-5px);
+}
+
+
+/* Image */
+.img-plat, .img-boisson, .img-dessert{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+
+/* Contenu */
+.card-body{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    flex: 1;
+}
+
+.prix{
+    font-weight: bold;
+    font-size: 0.85rem;
+    color: var(--texte3);
+    margin-top: auto;
+}
+
+.prix-programme{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+}
+
+.programme{
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: var(--bg3);
+    color: var(--texte2);
+    font-size: 0.85rem;
+}
+
+.card .titre-plat, .card .titre-boisson, .card .titre-dessert, .titre-offre{
+    color: var(--texte1);
+    font-weight: 600;
+    margin-bottom: 13px;
+    font-size: 1rem;
+}
+
+.card .texte-plat, .card .texte-boisson, .card .texte-dessert, .texte-offre{
+    color: var(--texte1);
+    font-size: 0.85rem;
+}
+
+.autre-menu{
+    margin-bottom: 30px;
+}
+
+.menu-modal .modal-title{
+    color: var(--texte3);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.autre-menu button{
+    border: none;
+    gap: 30px;
+    margin: 0 10px;
+    padding: 7px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.autre-menu .menu-actif{
+    background-color: var(--bg3);
+    color: var(--texte2);
+}
+
+
+/* -----------------Section Galerie---------------- */
+
+.section-galerie{
+    background: var(--bg2);
+    padding: 80px 20px;
+}
+
+.img-galerie{
+    width: 100% !important;
+    height: 200px !important;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.img-galerie:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+
+

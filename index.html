@@ -1,12 +1,582 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La cour des Saveurs</title>
+    <title>La Cour des Saveurs</title>
+
+    <!-- Liens CSS -->
     <link rel="stylesheet" href="style.css">
-</head>
+
+    <!-- Liens Boootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
 <body>
-    
+    <!-- ---------Entête--------- -->
+    <header>
+        <nav class="navbar navbar-expand-lg position-fixed w-100 top-0 left-0">
+            <div class="container">
+
+                <img src="images/logo.png" alt="Logo du restaurant" class="img-fluid" width="50px" loading="lazy">
+
+                <a class="navbar-brand m-2 fs-5 fw-bold nom-restaurant" href="#">La Cour Des Saveurs</a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#section-menu">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#section-galerie">Galerie</a>
+                        </li>
+                        <li>
+                            <a class="nav-link" href="#section-reservation">Réservation</a>
+                        </li>
+                        <li>
+                            <a class="nav-link" href="#sectiion-temoignage">Témoignages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="contenu-header top-0 left-0 w-100">
+            <div class="contenu text-center d-flex flex-column justify-content-center align-items-center">
+                <h4 class="sous-titre-header">Bienvenue à</h4>
+                <h1 class="titre-header fw-bold">La Cour des Saveurs</h1>
+                <p>La noblesse du goût dans un endroit qui régale</p>
+                <div class="appel-action d-flex flex-wrap justify-content-center gap-3">
+                    <a href="" class="action-reserver">Réserver une table</a>
+                    <a href="#section-menu" class="action-commander">Commander</a>
+                    <a href="" class="action-contact">Nous contacter</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ------------ Le contenu de notre page ----------- -->
+    <main>
+        <!-- Section menu du restaurant -->
+        <section id="section-menu" class="section-menu">
+            <div class="container d-flex flex-column">
+                <h2 class="text-center titre fs-3">Notre menu</h2>
+                <hr class="trait">
+                <p class="text-center sous-titre">Découvrez une sélection de plats savoureux qui mettent à l’honneur la
+                    richesse des cuisines africaines et européennes.
+                    Nos chefs passionnés préparent chaque recette avec soin, en utilisant des ingrédients frais et des
+                    épices authentiques afin d’offrir des saveurs uniques et équilibrées.</p>
+                <div class="autre-menu d-flex flex-wrap justify-content-center gap-1 mb-3">
+
+                    <button class="menu-actif">Menu principal</button>
+
+                    <!-- Les trois bouttons qui permette d'ouvrir les fenêtres Boissons, Desserts et Offres spéciales -->
+                    <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#popBoissons">
+                        Boissons
+                    </button>
+                    <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#popDesserts">
+                        Desserts
+                    </button>
+                    <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#popOffres">
+                        Offres spéciales
+                    </button>
+                </div>
+
+                <!-- Menu principal -->
+                <div class="menu-principal">
+
+                    <div class="card">
+                        <img src="images/plat_poulet_yassa.webp" class="img-plat" alt="Poulet Yassa">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Poulet Yassa</h3>
+                            <p class="texte-plat">
+                                Plat sénégalais de poulet mariné dans une sauce à base d'oignons, de citron et de
+                                moutarde.
+                            </p>
+                            <span class="prix">11,00 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_thieboudienne.webp" class="img-plat" alt="Plat sénégalais Thieboudienne">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Thieboudienne</h3>
+                            <p class="texte-plat">
+                                Plat sénégalais préparé avec du poisson ou du poulet, du riz et des légumes.
+                            </p>
+                            <span class="prix">14,00 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_mafe_boeuf.webp" class="img-plat" alt="Mafé au boeuf">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Mafé au boeuf</h3>
+                            <p class="texte-plat">
+                                Plat d'Afrique de l'Ouest avec sauce arachide, riz et boeuf.
+                            </p>
+                            <span class="prix">13,50 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_boeufbourg.webp" class="img-plat" alt="Boeuf bourguignon">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Boeuf bourguignon</h3>
+                            <p class="texte-plat">
+                                Plat français de boeuf braisé dans du vin rouge avec légumes.
+                            </p>
+                            <span class="prix">15,00 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_attieke.webp" class="img-plat" alt="Attiéké et poisson grillé">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Attiéké & poisson grillé</h3>
+                            <p class="texte-plat">
+                                Plat ivoirien composé de semoule de manioc et de poisson grillé.
+                            </p>
+                            <span class="prix">13,00 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_poulet_DG.webp" class="img-plat" alt="Poulet DG">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Poulet DG</h3>
+                            <p class="texte-plat">
+                                Plat camerounais composé de poulet, plantains et légumes.
+                            </p>
+                            <span class="prix">14,50 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_paelle_espagnole.webp" class="img-plat" alt="Paella espagnole">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Paella espagnole</h3>
+                            <p class="texte-plat">
+                                Riz espagnol avec poulet, haricots blancs et épices.
+                            </p>
+                            <span class="prix">16,00 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_lasagna.webp" class="img-plat" alt="Lasagnes à la bolognaise">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Lasagnes à la bolognaise</h3>
+                            <p class="texte-plat">
+                                Plat italien avec pâtes lasagnes, sauce bolognaise et fromage.
+                            </p>
+                            <span class="prix">14,00 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_poulet_muamba.webp" class="img-plat" alt="Poulet Moamba">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Poulet Moamba</h3>
+                            <p class="texte-plat">
+                                Plat congolais au poulet cuit au beurre de palme et aux épices.
+                            </p>
+                            <span class="prix">13,50 €</span>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="images/plat_couscous.webp" class="img-plat" alt="Couscous">
+                        <div class="card-body">
+                            <h3 class="titre-plat">Couscous</h3>
+                            <p class="texte-plat">
+                                Plat du Maghreb composé de semoule, légumes et viande.
+                            </p>
+                            <span class="prix">12,00 €</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Les menus affichés en Pop Up -->
+                <div class="menu-modal">
+                    <!-- Les lignes de codes ci-dessous permettent d'afficher la carte de boissons -->
+                    <div class="menu-boissons">
+                        <div class="modal fade" id="popBoissons" tabindex="-1">
+                            <div class="modal-dialog modal-dialog-scrollable">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">Nos boissons</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <div class="boissons">
+                                            <div class="card">
+                                                <img src="images/boisson_bissap.webp" class="img-boisson"
+                                                    alt="Bissap Sprit">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Bissap Sprit</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson rafraîchissante et colorée, inspirée du traditionnel
+                                                        bissap
+                                                        africain.
+                                                    </p>
+                                                    <span class="prix">4,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_smoothie_mangue.webp" class="img-boisson"
+                                                    alt="Smoothie Baobab Mangue">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Smoothie Baobab Mangue</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson mélangeant la douceur de la mangue avec les
+                                                        bienfaits du
+                                                        baobab.
+                                                    </p>
+                                                    <span class="prix">4,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_gingembre_citron.webp" class="img-boisson"
+                                                    alt="Ginger & Citron Tonic">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Ginger & Citron Tonic</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson pétillante et épicée, parfaite pour les amateurs de
+                                                        saveurs
+                                                        audacieuses.
+                                                    </p>
+                                                    <span class="prix">4,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_cocktail_ananas_coco.webp" class="img-boisson"
+                                                    alt="Cocktail Ananas Coco">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Cocktail Ananas Coco</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson mélangeant les saveurs tropicales de l'ananas et de
+                                                        la
+                                                        noix
+                                                        de coco.
+                                                    </p>
+                                                    <span class="prix">4,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_soda.webp" class="img-boisson" alt="Soda">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Soda</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson pétillante et rafraîchissante, parfaite pour
+                                                        accompagner
+                                                        votre repas.
+                                                    </p>
+                                                    <span class="prix">2,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_limonade_bio.webp" class="img-boisson"
+                                                    alt="Limonade Bio">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Limonade Bio</h3>
+                                                    <p class="texte-boisson">
+                                                        Une limonade biologique, naturelle et rafraîchissante.
+                                                    </p>
+                                                    <span class="prix">4,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_vin_blanc_chardonnay.webp" class="img-boisson"
+                                                    alt="Vin Blanc, Chardonnay">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Vin Blanc - Chardonnay</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson alcoolisée, élégante et rafraîchissante.
+                                                    </p>
+                                                    <span class="prix">10,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_vin_rouge_pinot-noir.webp" class="img-boisson"
+                                                    alt="Vin Rouge, Pinot Noir">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Vin Rouge - Pinot Noir</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson alcoolisée, élégante et rafraîchissante.
+                                                    </p>
+                                                    <span class="prix">10,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_cafee_touba_latte.webp" class="img-boisson"
+                                                    alt="Café Touba Latte">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Café Touba Latte</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson chaude et épicée, parfaite pour les amateurs de
+                                                        café.
+                                                    </p>
+                                                    <span class="prix">1,50 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/boisson_the.webp" class="img-boisson" alt="Thé">
+                                                <div class="card-body">
+                                                    <h3 class="titre-boisson">Thé</h3>
+                                                    <p class="texte-boisson">
+                                                        Une boisson chaude et rafraîchissante, parfaite pour les
+                                                        amateurs de
+                                                        thé.
+                                                    </p>
+                                                    <span class="prix">1,50 €</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Les lignes de codes ci-dessous permettent d'afficher la carte de desserts -->
+                    <div class="menu-desserts">
+                        <div class="modal fade" id="popDesserts" tabindex="-1">
+                            <div class="modal-dialog modal-dialog-scrollable">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">Nos desserts</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <div class="desserts">
+                                            <div class="card">
+                                                <img src="images/dessert_tiramisu_mangue.webp" class="img-dessert"
+                                                    alt="Tiramisu à la mangue">
+                                                <div class="card-body">
+                                                    <h3 class="titre-dessert">Tiramisu à la mangue</h3>
+                                                    <p class="texte-dessert">
+                                                        Un dessert exotique et rafraîchissante, variant fruitée du
+                                                        classique
+                                                        tiramisu italien.
+                                                    </p>
+                                                    <span class="prix">3,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/dessert_crepe_plantain.webp" class="img-dessert"
+                                                    alt="Crêpes à la banane plantain">
+                                                <div class="card-body">
+                                                    <h3 class="titre-dessert">Crêpes à la banane plantain</h3>
+                                                    <p class="texte-dessert">
+                                                        Une recette savoureuse préparée à partir de farine de banane
+                                                        plantain.
+                                                    </p>
+                                                    <button class="commander">Commander</button>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/dessert_cheesecake_bissap.webp" class="img-dessert"
+                                                    alt="Cheesecake au bissap">
+                                                <div class="card-body">
+                                                    <h3 class="titre-dessert">Cheesecake au bissap</h3>
+                                                    <p class="texte-dessert">
+                                                        Une version rafraîchissante et originale du classique cheescake
+                                                        avec
+                                                        du
+                                                        bissape.
+                                                    </p>
+                                                    <span class="prix">3,00 €</span>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <img src="images/dessert_gateau_moelleux.webp" class="img-dessert"
+                                                    alt="Gâteau moelleux">
+                                                <div class="card-body">
+                                                    <h3 class="titre-dessert">Gâteau moelleux</h3>
+                                                    <p class="texte-dessert">
+                                                        Un dessert tendre, aérien et fondant, caractérisé par sa texture
+                                                        légère
+                                                        et humide.
+                                                    </p>
+                                                    <span class="prix">3,00 €</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Les lignes de codes ci-dessous permettent d'afficher les offres spéciales -->
+                    <div class="menu-offres">
+                        <div class="modal fade" id="popOffres" tabindex="-1">
+                            <div class="modal-dialog modal-dialog-scrollable">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">Nos offres spéciales</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <div class="offres">
+                                            <div class="card">
+                                                <h4 class="titre-offre">Menu duo</h4>
+                                                <p class="texte-offre">Pour 2 personnes (couple ou amis) : 2 plats + 1
+                                                    dessert à partager + 2 boissons</p>
+                                                <div class="prix-programme">
+                                                    <span class="prix">25,00 </span>
+                                                    <span class="programme">A partir de 18H</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="card">
+                                                <h4 class="titre-offre">Déjeuner Express</h4>
+                                                <p class="texte-offre">Formule déjeuner : 1 plat + 1 dessert + 1 boisson
+                                                </p>
+                                                <div class="prix-programme">
+                                                    <span class="prix">17,00 </span>
+                                                    <span class="programme">Entre 12H - 14H</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="card">
+                                                <h4 class="titre-offre">Privatisation & Événements</h4>
+                                                <p class="texte-offre">Réservez la salle pour votre événement privé
+                                                    (anniversaire, entreprise...) avec menu sur mesure.</p>
+                                                <div class="prix-programme">
+                                                    <span class="prix">Sur devis</span>
+                                                    <span class="programme">Sur réservation</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="card">
+                                                <h4 class="titre-offre">Offre étudiant</h4>
+                                                <p class="texte-offre">Bénéficiez de 15% de réduction sur l'ensemble de
+                                                    votre addition ou d'une boisson offerte sur présentation d'une carte
+                                                    étudiant</p>
+                                                <div class="prix-programme">
+                                                    <span class="prix">-15 % ou boisson offerte</span>
+                                                    <span class="programme">A tout moment</span>
+                                                </div>
+                                            </div>
+
+                                            <div class="card">
+                                                <h4 class="titre-offre">Offre Fidélité</h4>
+                                                <p class="texte-offre">A votre 5ème visite, bénéficiez de 10% de
+                                                    réduction
+                                                    sur l'ensemble de votre addition.</p>
+                                                <div class="prix-programme">
+                                                    <span class="prix">-10 %</span>
+                                                    <span class="programme">Programme de fidélité</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Section Galerie -->
+        <section id="section-galerie" class="section-galerie">
+            <div class="container">
+                <h2 class="text-center titre fs-3">Galerie</h2>
+                <hr class="trait">
+                <p class="text-center sous-titre">Plongez dans l’univers de notre restaurant à travers cette galerie qui
+                    reflète l’ambiance chaleureuse et conviviale de notre établissement.
+                    Chaque image raconte une partie de notre histoire : celle d’une passion pour la gastronomie, le
+                    partage et la découverte des saveurs.
+                    Que ce soit la présentation de nos plats, l’énergie de notre équipe en cuisine ou le cadre
+                    accueillant du restaurant, cette galerie vous invite à vivre un aperçu de l’expérience que nous
+                    souhaitons offrir à chacun de nos visiteurs.
+                </p>
+
+                <div class="galerie row g-3 mt-4">
+                    <div class="col-md-4 col-sm-6">
+                        <img src="images/galerie-a.webp" class="img-fluid img-galerie" alt="Plat africain">
+                    </div>
+
+                    <div class="col-md-4 col-sm-6">
+                        <img src="images/galerie-b.webp" class="img-fluid img-galerie" alt="Plat gastronomique">
+                    </div>
+
+                    <div class="col-md-4 col-sm-6">
+                        <img src="images/galerie-c.webp" class="img-fluid img-galerie" alt="Restaurant intérieur">
+                    </div>
+
+                    <div class="col-md-4 col-sm-6">
+                        <img src="images/galerie-d.webp" class="img-fluid img-galerie" alt="Cuisine">
+                    </div>
+
+                    <div class="col-md-4 col-sm-6">
+                        <img src="images/galerie-f.webp" class="img-fluid img-galerie" alt="Plat">
+                    </div>
+
+                    <div class="col-md-4 col-sm-6">
+                        <img src="images/galerie-h.webp" class="img-fluid img-galerie" alt="Ambiance restaurant">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Section Reservation -->
+        <section id="section-reservation" class="container section-reservation">
+
+        </section>
+    </main>
+
+
+    <script src="script.js"></script>
 </body>
+
 </html>
